@@ -1,0 +1,48 @@
+{
+  "polyfillFiles": [
+    "static/chunks/polyfills-42372ed130431b0a.js"
+  ],
+  "devFiles": [],
+  "ampDevFiles": [],
+  "lowPriorityFiles": [
+    "static/XKA-bgTbWwc897912P00J/_buildManifest.js",
+    "static/XKA-bgTbWwc897912P00J/_ssgManifest.js"
+  ],
+  "rootMainFiles": [],
+  "pages": {
+    "/": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-64ad27b21261a9ce.js",
+      "static/chunks/main-5e450df66d6c1b57.js",
+      "static/chunks/664-d254d21a6fe56bff.js",
+      "static/chunks/pages/index-589d3fa1e014cafe.js"
+    ],
+    "/_app": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-64ad27b21261a9ce.js",
+      "static/chunks/main-5e450df66d6c1b57.js",
+      "static/chunks/pages/_app-5810f0a972a88d88.js"
+    ],
+    "/_error": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-64ad27b21261a9ce.js",
+      "static/chunks/main-5e450df66d6c1b57.js",
+      "static/chunks/pages/_error-7a92967bea80186d.js"
+    ],
+    "/heatmap": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-64ad27b21261a9ce.js",
+      "static/chunks/main-5e450df66d6c1b57.js",
+      "static/chunks/664-d254d21a6fe56bff.js",
+      "static/chunks/pages/heatmap-c619c4d922d33275.js"
+    ],
+    "/session/[id]": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-64ad27b21261a9ce.js",
+      "static/chunks/main-5e450df66d6c1b57.js",
+      "static/chunks/664-d254d21a6fe56bff.js",
+      "static/chunks/pages/session/[id]-0c5650c66e588b7d.js"
+    ]
+  },
+  "ampFirstPages": []
+}
